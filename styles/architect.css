@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+/* share style */
+
+.display-flex{
+ display: flex;
+}
+.text-orange{
+    color: #FF900E;
+}
+.text-color{
+    color: #424242;
+}
+.text-light-color{
+     color: #727272;
+}
+.bg-light{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+.btn{
+    background-color: #FF900E;
+    color: #ffffff;
+    padding: 20px 25px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-radius: 8pc;
+    border: none;
+}
+main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+main > section{
+    margin-top: 130px;
+}
+.brand{
+    font-weight: 700;
+    font-size: 3rem;
+}
+.nav-item{
+    list-style: none;
+    margin-right: 30px;
+}
+.nav-links{
+    text-decoration: none;
+    font-weight: 500;
+}
+.navber{
+    justify-content: space-between;
+    align-items: center;
+}
+.navber, .banner{
+   max-width: 1440px;
+    margin: 0 auto;
+    
+}
+.banner-contant{
+    width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.banner-title{
+    font-weight: 700;
+       font-size: 4em;
+}
+.banner-img{
+    width: 100%;
+}
+.team{
+    align-items: center;
+}
+.team-img{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.team-feature{
+    margin-left: 130px;
+    max-width: 530px;
+}
+.section-title{
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+#part-1{
+    font-weight: 500;
+}
+.fact-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.fact{
+    border: 1PX solid #FF900E;
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.fact-number{
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+.fact-name{
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.fact-discription{
+    max-width: 540px;
+}
+.sponcer-info{
+    max-width: 540px;
+    margin: 50px auto;
+    text-align: center;
+
+}
+.sponcer-img{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+@media screen and (max-width:576px) {
+   .navber, .nav-link, .fact-container{
+    flex-direction: column;
+   }
+   .team-img{
+    grid-template-columns: repeat(1, 1fr);
+   }
+}
+.sponcer-img img{
+    filter: grayscale(100%)
+}
